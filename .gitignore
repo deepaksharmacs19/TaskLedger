@@ -1,0 +1,71 @@
+# Build artifacts
+build/
+out/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Testing/
+.ninja_deps
+.ninja_log
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+*.gcda
+*.gcno
+*.profraw
+
+# Runtime files
+*.wal
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+
+# IDE and Cursor
+.vs/
+.vscode/
+.idea/
+.cursor/
+.specstory/
+.cursorindexingignore
+*.user
+*.suo
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
