@@ -1,7 +1,7 @@
 # TaskLedger
 
 A C++20 embedded durable job-processing engine. TaskLedger is a systems
-engineering project, not a web CRUD demo. It implements a persistent state
+engineering project that implements a persistent state
 machine, indexed scheduling, concurrent clients, lease fencing, bounded retries,
 idempotent submission and crash recovery using a checksummed write-ahead log
 (WAL). It uses only the C++ standard library and native operating-system file APIs.
